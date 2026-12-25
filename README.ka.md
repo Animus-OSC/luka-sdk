@@ -232,5 +232,7 @@ python -m pytest
 ---
 
 <p align="center">
+  <a href="https://github.com/Animus-OSC/argus-connection">Argus</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/argus-sdk">Argus SDK</a> &nbsp;·&nbsp; <strong>Luka SDK</strong>
+  <br />
   <sub><a href="https://github.com/Animus-OSC">ANIMUS OSC</a> &nbsp;·&nbsp; <a href="CHANGELOG.md">ვერსიების ისტორია</a> &nbsp;·&nbsp; <a href="SECURITY.md">უსაფრთხოება</a> &nbsp;·&nbsp; <a href="LICENSE">ლიცენზია · Apache-2.0</a></sub>
 </p>

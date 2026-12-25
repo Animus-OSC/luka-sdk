@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Animus-OSC/animus-datalab-sdk/main/assets/banner.png" width="100%" alt="Animus DataLab">
+  <a href="https://github.com/Animus-OSC/luka-sdk"><img src="https://raw.githubusercontent.com/Animus-OSC/luka-sdk/main/assets/luka-sdk.webp" width="100%" alt="ANIMUS OSC · Luka SDK — Reproducible ML in Python"></a>
 </p>
 
-# Animus DataLab Python SDK
+# Luka SDK
 
-Production-oriented, typed Python SDK for **Animus DataPilot** dataset, experiment, CI provenance, artifact, and live-training telemetry APIs.
+**The typed Python client for Animus DataPilot.** It covers datasets, experiments, CI reports, artifacts and live training telemetry. On PyPI the package is called `animus-datalab`.
 
 **Current compatibility line:** SDK `1.2.x` · Dataset Registry `0.2.x` · Experiments `0.3.x`
 
@@ -187,7 +187,7 @@ sdk-python-v1.2.0
 
 The release workflow verifies compile, lint, typing, tests/branch coverage, package metadata and tag/version identity before publishing. Publication uses PyPI OIDC Trusted Publishing with attestations.
 
-See repository-level `RELEASING.md`, `CHANGELOG.md`, `docs/COMPATIBILITY.md`, `CONTRIBUTING.md`, and `SECURITY.md` for the release, compatibility, contribution, and vulnerability-reporting policies.
+See [Releasing](https://github.com/Animus-OSC/luka-sdk/blob/main/RELEASING.md), [Changelog](https://github.com/Animus-OSC/luka-sdk/blob/main/CHANGELOG.md), [Compatibility](https://github.com/Animus-OSC/luka-sdk/blob/main/docs/COMPATIBILITY.md), [Contributing](https://github.com/Animus-OSC/luka-sdk/blob/main/CONTRIBUTING.md) and [Security](https://github.com/Animus-OSC/luka-sdk/blob/main/SECURITY.md) for the release, compatibility, contribution, and vulnerability-reporting policies.
 
 ## Compatibility
 
